@@ -1,0 +1,41 @@
+# ===========================================================================
+# Sahulat brand theme for Streamlit
+# ---------------------------------------------------------------------------
+# Sahulat — a Pakistani super app ("one app for everyday services", PKR,
+# English + Roman Urdu). Same palette as charts.py and the CSS in
+# app_streamlit.py so the whole tool reads as one product.
+#
+# Brand palette
+#   Primary accent : Emerald Teal  #0F766E   (Mint #10B981 highlights)
+#   Dark ink       : Deep Navy     #0F2942   (headings / text)
+#   Page background: Off-White     #F8FAFC
+#   Card surface   : White         #FFFFFF   + soft mint callout #ECFDF5
+#   Subtle border  : #E2E8F0
+#   Status         : Success #059669 / Warning #D97706 / Error #DC2626
+# ===========================================================================
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"            # emerald teal accent (buttons, links, focus)
+backgroundColor = "#F8FAFC"         # clean off-white page
+secondaryBackgroundColor = "#FFFFFF" # white card / widget surface
+textColor = "#0F2942"               # deep navy ink
+font = "sans serif"                 # clean sans (Inter if available, else system)
+headingFont = "sans serif"
+borderColor = "#E2E8F0"             # subtle border
+baseRadius = "12px"                 # rounded 12px cards
+linkColor = "#0F766E"
+showWidgetBorder = true
+
+# Streamlit 1.58 maps status colors onto its base palette keys.
+greenColor = "#059669"              # success
+orangeColor = "#D97706"             # warning
+redColor = "#DC2626"                # error
+
+# Sidebar: white card look, soft mint hover, same navy ink.
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#ECFDF5" # soft mint callout
+textColor = "#0F2942"
+primaryColor = "#0F766E"
+borderColor = "#E2E8F0"
