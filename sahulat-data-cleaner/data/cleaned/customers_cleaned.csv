@@ -1,0 +1,18 @@
+customer_id,name,phone,city,area,joined_date
+C001,Ali Khan,0300-1234567,Karachi,DHA,2023-01-01
+C002,Sara Ahmed,0301-2345678,Karachi,Gulshan-e-Iqbal,2023-01-01
+C003,Bilal Hussain,0302-3456789,Karachi,DHA,2023-01-03
+C004,Ayesha Siddiqui,0303-4567890,karachi,Gulshan-e-Iqbal,2023-01-03
+C005,Usman Tariq,0304-5678901,Karachi,Clifton,2023-01-05
+C006,Fatima Noor,0305-6789012,KARACHI,Clifton,2023-01-06
+C007,Zain Malik,0306-7890123,Karachi,Saddar,2023-01-07
+C008,Unknown,0307-8901234,Karachi,F-7,2023-01-08
+C009,Hina Raza,0308-9012345,Karachi,Unknown,2023-01-09
+C010,Omar Farooq,0309-0123456,Karachi,Gulberg,2023-01-10
+C011,Sana Iqbal,0310-1234567,Karachi,F-7,
+C012,Kamran Akmal,0311-2345678,Karachi,Saddar,2023-01-12
+C013,Mehwish Fatima,0312-3456789,Karachi,DHA,2023-01-13
+C014,Danish Ali,0313-4567890,Karachi,Gulshan-e-Iqbal,2023-01-14
+C015,Nadia Rizwan,0315-1111111,Karachi,Clifton,2023-01-16
+C016,Tariq Jamil,0316-2222222,Karachi,Saddar,2023-01-17
+C017,Rabia Khan,0317-3333333,Karachi,F-7,2023-01-18

@@ -1,0 +1,17 @@
+payment_id,booking_id,customer_id,amount_pkr,payment_method,payment_status,payment_date,amount_pkr_valid
+PAY001,B001,C001,1500.0,Cash,Paid,2024-01-05,True
+PAY002,B002,C002,1500.0,Card,Paid,2024-01-05,True
+PAY003,B003,C003,2000.0,JazzCash,Paid,2024-01-05,True
+PAY004,B004,C004,1500.0,EasyPaisa,Paid,2024-01-07,True
+PAY005,B005,C005,500.0,Cash,Pending,2024-01-08,True
+PAY006,B006,C006,4500.0,Card,Pending,2024-01-08,True
+PAY007,B007,C007,3000.0,Bank Transfer,Paid,2024-01-09,True
+PAY008,B008,C008,,Cash,Paid,2024-01-09,False
+PAY009,B009,C009,,Card,Refunded,2024-01-10,False
+PAY010,B010,C010,,Cash,Failed,2024-01-10,False
+PAY011,B011,C011,800.0,JazzCash,Paid,2024-01-11,True
+PAY012,B012,C012,1200.0,Card,Paid,,True
+PAY013,B016,C016,1000.0,Cash,Paid,2024-01-16,True
+PAY014,B017,C017,1500.0,Card,Paid,2024-01-17,True
+PAY015,B019,C019,2500.0,EasyPaisa,Paid,2024-01-19,True
+PAY016,B020,C020,2500.0,Cash,Paid,2024-01-20,True

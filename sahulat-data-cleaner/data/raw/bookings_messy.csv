@@ -1,0 +1,24 @@
+booking_id,customer_id,provider_id,service_type,area,booking_date,quoted_price,booking_status
+ B001 ,C001,P001,AC Repair,DHA,2024-01-05,1500,Confirmed
+B002,C002,P002,Plumbing,dha,05/01/2024,"Rs. 1,500",pending
+B003,C003,P003,Cleaning,D.H.A,05-Jan-2024,PKR 2000,Confirmed
+B004,C004,P004,Electrical,DHA Karachi,2024/01/07,1.5k,Completed
+B005,C005,P001,AC Repair,gulshan,2024-01-08,five hundred,Confirmed
+B006,C006,P002,Plumbing,Gulshan e Iqbal,08-01-2024,4500,Pending
+B007,C007,P003,Cleaning,Gulshan-e-Iqbal,2024-01-09,"3,000 PKR",Completed
+B008,C008,P004,Electrical,GULSHAN E IQBAL,09/01/2024,abc,Confirmed
+B009,C009,P001,AC Repair,Clifton,2024-01-10,-200,Confirmed
+B010,C010,P002,Plumbing,clifton ,10-Jan-2024,0,Cancelled
+B011,C011,P003,Cleaning,Clifton Block 5,2024-01-11,,Confirmed
+B012,C012,P004,Electrical,saddar,not a date,1200,Confirmed
+B013,C013,P001,AC Repair,saddar,2024-01-13,Rs.500,Completed
+B014,C014,P002,Plumbing,Saddar,13/01/2024,"PKR1,200",Pending
+B015,,P003,Cleaning,F-7,2024-01-14,800,Confirmed
+,C015,P004,Electrical,F-7,2024-01-15,1000,Confirmed
+B016,C016,P001,AC Repair,F-7,2024-01-16,1000,Confirmed
+B016,C016,P001,AC Repair,F-7,2024-01-16,1000,Confirmed
+B017,C017,P002,Plumbing,F-7,2024-01-17,1500,Pending
+B017,C017,P002,Plumbing,F-7,2024-01-17,1500,Confirmed
+B018,C018,P003,Cleaning,,2024-01-18,2000,Confirmed
+B019,C019,P004,Electrical,Gulberg,2024-01-19,2500,Completed
+B020,C020,P001,AC Repair,gulberg,20-Jan-2024,2.5k,Confirmed
